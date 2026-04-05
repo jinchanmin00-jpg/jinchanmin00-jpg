@@ -14,4 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-*i am student*
+Hi, I'm jinchanmin 진찬민 /jinchanmin00-jpg
+I am a sophomore in Computer Engineering at Yeungnam University.
+I am interested in app and game development.
+Currently, I am learning C and Python while building my project experience.
+
